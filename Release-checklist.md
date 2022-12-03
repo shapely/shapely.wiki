@@ -7,10 +7,10 @@ Releasing:
 * Push the RLS commit ``git push upstream main``
 * Also push the tag! ``git push upstream --tags ``
 * Then the github worflow will create sdist/wheel, upload to PyPI, create a GitHub release, and attach the sdist
-* Manually download the aarch64 wheels from CircleCI and upload those to pypi using twine (`twine upload dist/*`)
 * Manually update the GitHub release body text (with content from changelog)
 
 Packaging:
 
 * update on conda-forge should be done automatically once the github release is made
-* PyPI is already done by workflow
+* PyPI is already done by workflow from GitHub actions
+* Manually download the aarch64 wheels from CircleCI and upload those to PyPI using twine (`twine upload dist/*`)
