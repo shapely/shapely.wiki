@@ -13,4 +13,15 @@ Packaging:
 
 * update on conda-forge should be done automatically once the github release is made
 * PyPI is already done by workflow from GitHub actions
-* Manually download the aarch64 wheels from CircleCI and upload those to PyPI using twine (`twine upload dist/*`)
+* Manually download the aarch64 wheels from CircleCI and upload those to PyPI using twine:
+
+  ```
+  mkdir wheelhouse
+  cd wheelhouse
+  export CIRCLE_TOKEN=':your_token'
+  curl -H "Circle-Token: $CIRCLE_TOKEN" https://circleci.com/api/v1.1/project/github/shapely/shapely/latest/artifacts \
+     | grep -o 'https://[^"]*' \
+     | wget --verbose --header "Circle-Token: $CIRCLE_TOKEN" --input-file -
+
+  twine upload *
+  ```
