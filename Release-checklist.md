@@ -18,9 +18,9 @@ Packaging:
   ```
   mkdir wheelhouse
   cd wheelhouse
-  curl https://circleci.com/api/v1.1/project/github/geopandas/pyogrio/latest/artifacts \
+  curl https://circleci.com/api/v1.1/project/github/shapely/shapely/latest/artifacts \
      | grep -o 'https://[^"]*' \
      | wget --input-file -
   twine upload *
-  # twine upload * --repository pyogrio # if you configured .pypirc to use specific token for pyogrio
+  # twine upload * --repository shapely # if you configured .pypirc to use specific token for shapely
   ```
