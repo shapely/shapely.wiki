@@ -18,10 +18,9 @@ Packaging:
   ```
   mkdir wheelhouse
   cd wheelhouse
-  export CIRCLE_TOKEN=':your_token'
-  curl -H "Circle-Token: $CIRCLE_TOKEN" https://circleci.com/api/v1.1/project/github/shapely/shapely/latest/artifacts \
+  curl https://circleci.com/api/v1.1/project/github/geopandas/pyogrio/latest/artifacts \
      | grep -o 'https://[^"]*' \
-     | wget --verbose --header "Circle-Token: $CIRCLE_TOKEN" --input-file -
-
+     | wget --input-file -
   twine upload *
+  # twine upload * --repository pyogrio # if you configured .pypirc to use specific token for pyogrio
   ```
