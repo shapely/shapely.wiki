@@ -1,7 +1,7 @@
 Releasing:
 
 * Check or update the copyright year on Line 15 in `shapely/docs/conf.py`
-* Update `version` and `release-date` fields in `CITATION.txt`
+* Update `version` and `date-released` fields in `CITATION.cff`
 * Make an empty release commit: ``git commit --allow-empty -m 'RLS: 2.0.0'``
 * Tag the commit using an annotated tag. ``git tag -a 2.0.0 -m "Version 2.0.0"``
 * Push the RLS commit ``git push upstream main``
