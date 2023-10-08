@@ -1,7 +1,12 @@
-Releasing:
+Checklist before starting a release:
 
+* All wheel building infrastructure up to date? (latest Python and GEOS version) Also on CircleCI for the Linux aarch64 wheels?
 * Check or update the copyright year on Line 15 in `shapely/docs/conf.py`
 * Update `version` and `date-released` fields in `CITATION.cff`
+* Add date to release notes (both in CHANGES.txt and /docs/release/2.x.rst)
+
+Releasing:
+
 * Make an empty release commit: ``git commit --allow-empty -m 'RLS: 2.0.0'``
 * Tag the commit using an annotated tag. ``git tag -a 2.0.0 -m "Version 2.0.0"``
 * Push the RLS commit ``git push upstream main``
