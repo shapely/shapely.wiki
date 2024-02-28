@@ -29,3 +29,11 @@ Packaging:
   twine upload *
   # twine upload * --repository shapely # if you configured .pypirc to use specific token for shapely
   ```
+
+
+When branching for maintenance, we tag the next commit on main with the dev version of the future major release. For example, after branching for 2.0.x, we tag for 2.1 dev:
+
+```
+git tag 2.1.0.dev0 eeef37fcf398afeb6342d37b63037dc398fa1a5c
+git push upstream --tags
+```
