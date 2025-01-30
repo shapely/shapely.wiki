@@ -9,7 +9,7 @@ Releasing:
 
 * Make an empty release commit: ``git commit --allow-empty -m 'RLS: 2.0.0'``
 * Tag the commit using an annotated tag. ``git tag -a 2.0.0 -m "Version 2.0.0"``
-* Push the RLS commit ``git push upstream main``
+* Push the RLS commit ``git push upstream main`` (for bugfix release: ``git push upstream maint-2.0``)
 * Also push the tag! ``git push upstream --tags ``
 * Then the github worflow will create sdist/wheel, upload to PyPI, create a GitHub release, and attach the sdist
 * Manually update the GitHub release body text (with content from changelog)
