@@ -1,6 +1,6 @@
 Checklist before starting a release:
 
-* All wheel building infrastructure up to date? (latest Python and GEOS version) Also on CircleCI for the Linux aarch64 wheels?
+* All wheel building infrastructure up to date? (latest Python and GEOS version)
 * Check or update the copyright year on Line 15 in `shapely/docs/conf.py`
 * Update `version` and `date-released` fields in `CITATION.cff`
 * Add date to release notes (both in CHANGES.txt and /docs/release/2.x.rst), ensure the list is complete, and add acknowledgements (eg based on `git shortlog -s 2.0.1..2.0.2`)
