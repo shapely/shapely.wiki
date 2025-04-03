@@ -18,18 +18,6 @@ Packaging:
 
 * update on conda-forge should be done automatically once the github release is made
 * PyPI is already done by workflow from GitHub actions
-* Manually download the aarch64 wheels from CircleCI and upload those to PyPI using twine:
-
-  ```
-  mkdir wheelhouse
-  cd wheelhouse
-  curl https://circleci.com/api/v1.1/project/github/shapely/shapely/latest/artifacts \
-     | grep -o 'https://[^"]*' \
-     | wget --input-file -
-  twine upload *
-  # twine upload * --repository shapely # if you configured .pypirc to use specific token for shapely
-  ```
-
 
 When branching for maintenance, we tag the next commit on main with the dev version of the future major release. For example, after branching for 2.0.x, we tag for 2.1 dev:
 
